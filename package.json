@@ -1,0 +1,17 @@
+{
+  "name": "song-request-app-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web request lagu QRIS ShinWon untuk Vercel dengan PostgreSQL",
+  "main": "api/[...route].js",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "vercel": "^41.7.8"
+  }
+}
